@@ -1,0 +1,1 @@
+- **The Fix:** Open **Task Manager** (`Ctrl` + `Shift` + `Esc`) to identify the exact process spiking resources. If an enterprise security agent is stuck in a scan loop, check if an IT push/update is running. You can also restart the specific background service via `services.msc` or run a Group Policy update (`gpupdate /force`) to clear stuck configurations.
